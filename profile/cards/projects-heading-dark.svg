@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 68" width="1280" height="68" role="img" aria-label="Featured Projects">
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAASMABAAAAAACRAAAAQyAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVF4AXBEICoZchTwLHgABNgIkAx4EIAWEPgcgDAcbNgfIngV2w3VRQLHUJQtd/7Ex5sOFePj/e9/2Oe+mlcKhYGkWCrUGFE00lAEakVqWD8iAdBz+B7rZpXWo+OSSEvBgCR6qwayBiqem04vI5uP/ZraZIS8+/m+mENLuu2iqCQYcBkTh6n8AZNj//73Tn3WiBVgPm4BRxtH9Y7VxrAHStgQSivc8vjCgsJNFnYjyFtkdwV4PvLtAKyCF0CoEmo0qhmzo262QpkAtDgLN5tVKaHk27zCzE5AFfXqVPER2QzL5GEcB7AuT4wiwoQZImliGYebeAvDFJNv8+z+M9vOQ5klAnr+NgZzPF5iULIRGiV6JmJVwNzg0iwC3lxlDsoV5RVJUQkYnQKBCRokngPwAIPNr4wggvoFENbM5QkmSHXM74PB6kwh6lG623RJ5gUbchX5H7Z8brrvigvMhLJ0QtbgOonafHQW6QCRxCQDKnchSBFKmRRqbJls59n27u7MymzqaVhrzWgJcH8fOsXq49uPRov3hcmZrNIokPsRi3G2RCDQ/RDlbw5D3Ee62GMK9D4e5yZV8JjCGqOATmzmOGmrTysWyKs2ebo0i3GHJxOZoK/3ZmdkJzHaBBaAowbk5WYkEYWs6rS6OWyRmslZODnmHyC5YkGmtNpaBkwttkQiUNUeb5rIeb3JLEYmoVxi7+nzpynMPevO104PIvCB+F8+1FRe7M/5DQ/byBH6CIgU+sg9JBjC+j3Ar1SSOk4TSrCQjyCSVbjXfXz0DvL1qGBBKGE2VRhIkfQzBrhBJmcgqwjtTCPp6kjZ/qO+pTzTTEPhnaPuXdVqmhcym24W5AbdGb1SruYWac2fp9LSrxTloCunnYbBizOcnMoAdZqKU9POIblxxKiml58Zlqgi83uDtJ21IIAqQhKhXnqPd07y2B9cbFUq9Ad/T8MAfCEYg9Kmo9mEi/7BqZJtwTrRps0Sjl+EanWQzoDEOoGJXpltMqTQqvULc3EpcCZZSRd2jJlxgD7QRvTMj4NwitRyXqcVYC0rcD5UZi7rGKbnY1ceD+JbTH+lbW6ApA6OTTJ47Ty7TKeS4Tm7eJDjCAkAg14ru2NN1gWz5/7TE6if8eKePktP76PMvabwpwZn4AfUSBP8Z6qBF+L+swb+A8hJwwzh59QloiUH8LiMxNxBo90yaF1JGmiuAdS0eJYrShA9+EhRGvUKp3XdUWbcXFasGUJ1h7Yp6yyqVglb91jIHkaIOrZr/qU4cHGCNY0wwmcUYMyzEod+wQUNmUfrNIk1jDJswowNrAqsFrd+gOWMY0+z6TZsxjDWhHKYVhoc33l4u6imvHtFdOAoJB6/NNQ9YqcGatGR6jwSr5jbXVc5awvpbYXlYt2msEf1CY4cR5swawpruZa6fc9msSTNkUKhBw62vmxPUKoQ1DgVoF91vpEEiy7haPwwI5W8ivmFJOwAA) format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAARwABAAAAAACOAAAAQUAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAXBEICoZYhSQLHgABNgIkAx4EIAWEJgcgDAcb9AYjEaaLcizZXyZviPiO6pmtQuUJZotZZBDeQVG7CFnF8izPvymsjsP+bpmH8fD9mrznvt1kkrcfAFmRRWjr6oCEAorseERJ7D70P4B/+8m1MjOvoETykXaTI4Qs3nHuCoSqikC9KpKQQLqsqggybpfDh15eFmCbKABSW7ovEn66d/rHygp8bPGMo/brGoum/W+NsQUX4VGTEzqh9FBzWdpYuxMD+WoRF2gDSEJoIwSyPvqIJcvWbNFQwlNBIBtmmDTybKczB8+f0w7m4Mq0I7Woke7mGlaz07HPpFhAoslzDz9h1SK8yABbi0dPpHgUYwaIF/4XpGHpawaoCaEhoYuEIdKl4yfOB06eP3gm2gtdlAohRQcQSBD11ELaQfoDEgp0UQhWlVeg3f736wZYaJlVNtj6VOrsYv16m2iYp55oecfbBUwmxFO1B+1AH3QkErEWUAKSkITPJCgbNJoD2mRItlOndm2b7ZujG52q/dXevC1v2V1tezm9nlefg3fzeRRX3hfVPX8mXzn57pIu7+rejeqyPq1qnSgV2bytAxXDkay1ttoIoexIB+8mqmX9RY625WXtDBvEtjE4IYj9pJBTwf0Ieo5XJPIu7t9JHVRddj03pm1j8dg2tvXO49Plnrr1MyMtOdrK5XVKtark/gynUobvvL949/2u8cXnwVvRrjs3/eLCcu/g4DLvEzBv5ZA8b9Sa5DkOWW0MUuRMOxCGsAN1sAshA3cYFAUGAZf3zopMha0rLSqmInemWmnpf8lK9F+aBnG3q6rHGyob3qiqwO81cb2gyPw8WJrru7Zw22WfJZJPspO3yHgPv2sTmLYySJo3ao3ci/JWG67oDDoG/z9VKIVaJIFQgrTQCjx+OyoyVdlsUmNR5uhuONxFPyH6gbrA7YtDkKjyRru9+uYUPLZjMDF0SpDcg+i+RACzriqlTC/bPqun5dJnM6PXNofWRdammwGtLMVQVmFrBaSabkAqMzW2T4iuj65NNUJaVVaE4BfzhPwnTxgwLW4iuG9HL1LQlAP17uhjHL10HgikaeWp6tDJ/e3n/N8oip/wza+fxzc+/OdP6Z92F7+EugSCX5pOO0aUd1zz/XFph10GW2G13LBBP9u11phpHC0C7TxHwxvUVz5WSKjcpRBlEy1+LE2hjw9MSUPLVJjmpqk0zAFTTS/LjHVDDHIJ2uhmqmtomdprI79GHWRsWqhXCzUHKVT4UgzzLEecmBhbBb7W9tRr9VljvVKO4labr9cG6DmaomBqgEsDi3ORiu9sVJ0I6cb7z5vqjc2tt/hvFlsI8wPhFoO3uWHe3+JlAZfWjhs6hKu/11uPTeyZJ43auHJ+nuVHKXeKc6V6df6EtW04U53s8Tx7imkgWt+Jp/sXywcAAAA=) format('woff2');}
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    
+    .psq { opacity: 1; transform: scale(1); transform-box: fill-box; transform-origin: center; animation: pPop 11s ease-out infinite both; }
+    @keyframes pPop {
+      0% { opacity: 0; transform: scale(0.2); }
+      10% { opacity: 1; transform: scale(1); }
+      28% { opacity: 1; transform: scale(1.2); }
+      40% { opacity: 1; transform: scale(1); }
+      58% { opacity: 1; transform: scale(1.16); }
+      70%, 88% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.2); }
+    }
+  
+    
+  .frameGlow { animation: frameMarch 9s linear infinite; }
+  @keyframes frameMarch { to { stroke-dashoffset: -520; } }
+  .ping { transform-box: fill-box; transform-origin: center; animation: ping 1.8s ease-out infinite; }
+  @keyframes ping {
+    0% { transform: scale(0.7); opacity: 0.75; }
+    70%, 100% { transform: scale(2.4); opacity: 0; }
+  }
+  .caret { animation: caretBlink 1.05s steps(1) infinite; }
+  @keyframes caretBlink { 0%, 46% { opacity: 1; } 50%, 100% { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important;}}
+  </style>
+  
+    
+    <rect x="4" y="6" width="1274" height="62" rx="15" fill="#090405" opacity="0.75"/>
+    <rect x="1" y="1" width="1275" height="62" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+    <rect class="frameGlow" x="1.6" y="1.6" width="1273.8" height="60.8" rx="13" fill="none" stroke="#FF5A5E" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="36 385" opacity="0.55"/>
+    <line x1="16" y1="2.5" x2="1260" y2="2.5" stroke="rgba(255,235,235,0.08)" stroke-width="1.5" stroke-linecap="round"/>
+  
+    <text x="36" y="39" font-size="14" font-weight="700" fill="#A98F8B">FEATURED PROJECTS</text>
+    <rect class="psq" x="1098" y="26" width="14" height="14" rx="3" fill="#24100F" style="animation-delay:0.00s"/><rect class="psq" x="1116" y="26" width="14" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.06s"/><rect class="psq" x="1134" y="26" width="14" height="14" rx="3" fill="#9A1218" style="animation-delay:0.12s"/><rect class="psq" x="1152" y="26" width="14" height="14" rx="3" fill="#E1141A" style="animation-delay:0.18s"/><rect class="psq" x="1170" y="26" width="14" height="14" rx="3" fill="#FF5A5E" style="animation-delay:0.24s"/><rect class="psq" x="1188" y="26" width="14" height="14" rx="3" fill="#24100F" style="animation-delay:0.30s"/><rect class="psq" x="1206" y="26" width="14" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.36s"/><rect class="psq" x="1224" y="26" width="14" height="14" rx="3" fill="#9A1218" style="animation-delay:0.42s"/>
+  
+</svg>

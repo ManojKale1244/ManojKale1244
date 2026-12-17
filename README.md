@@ -1,48 +1,118 @@
-# 💫 Hi 👋, I'm Manoj Kale
-Email Me 👉 ✉️ **manojkale187@gmail.com** For Collaboration/Project or Anything Else. 😊😊
- <img align="right" alt="Coding" width="250px" src="https://media.licdn.com/dms/image/v2/D5612AQGOmwfIE5mlWA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1674617947228?e=2147483647&v=beta&t=L-J1EFIJzlFXa-2bu5K-SqOT0PXYAaPZgXxnpneoF0U"><br/>
-- 🌱 **I’m currently learning:**  MERN Stack  Development
-
-- 💬 Ask me about: Collaboration | Tech Support
-
-- 💻 **My Portfolio :** https://www.manojkale.tech
- 
-- 📫 **How to reach me:** manojkale187@gmail.com
-  
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
-<br/>
-                               <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=00FF00&width=600&lines=%24+npm+run+dev;%24+Building+Full+Stack+Apps;%24+Learning+System+Design"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ManojKale1244&theme=react-dark"/>
-                               
-
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,nextjs,typescript,tailwind,git,github,docker&perline=5"/>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
+  <img src="profile/cards/header-light.svg" alt="MANOJ — Software Developer" width="100%" />
+</picture>
 </p>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" />
+  <img src="profile/cards/about-light.svg" alt="About me git log graph" width="100%" />
+</picture>
+</p>
 
-## 🏆 GitHub Developer Program Member
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" />
+  <img src="profile/cards/stack-light.svg" alt="Tech Stack" width="100%" />
+</picture>
+</p>
 
-I am a member of the GitHub Developer Program, building and integrating applications using GitHub APIs.
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" />
+  <img src="profile/cards/stats-light.svg" alt="GitHub Stats" width="49%" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" />
+  <img src="profile/cards/languages-light.svg" alt="Top Languages" width="49%" />
+</picture>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" />
+  <img src="profile/cards/streak-light.svg" alt="Contribution Streak" width="100%" />
+</picture>
+</p>
 
-<img src="https://media.giphy.com/media/UoLt6Tm8wlSnWGfSFs/giphy.gif" width="400"/>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg" />
+  <img src="profile/cards/projects-heading-light.svg" alt="Featured Projects" width="100%" />
+</picture>
+</p>
 
+<p align="center">
+<a href="https://github.com/ManojKale1244/AI-Powered-Code-Review-Assistant">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
+  <img src="profile/cards/project-1-light.svg" alt="AI-Powered-Code-Review-Assistant — Automated AI assistant for reviewing pull requests and code quality." width="49%" />
+</picture>
+</a>
+<a href="https://github.com/ManojKale1244/AgriScope">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
+  <img src="profile/cards/project-2-light.svg" alt="AgriScope — Smart agriculture platform for crop insights and farm analytics." width="49%" />
+</picture>
+</a>
+</p>
 
-## 🌐 Socials:
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manoj-kale-66ab8a32b) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?id=61559169939379) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/manoj_kale_2005) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/manoj_kale_2005_58524)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manojkale187@gmail.com) 
+<p align="center">
+<a href="https://github.com/ManojKale1244/Chakravyuh2.0">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
+  <img src="profile/cards/project-3-light.svg" alt="Chakravyuh2.0 — Interactive full-stack web application built with modern JS." width="49%" />
+</picture>
+</a>
+<a href="https://github.com/ManojKale1244/AssignmentDeadline_server">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
+  <img src="profile/cards/project-4-light.svg" alt="AssignmentDeadline_server — Backend API server for tracking student assignment deadlines." width="49%" />
+</picture>
+</a>
+</p>
 
+<p align="center">
+<a href="https://github.com/ManojKale1244">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
+  <img src="profile/cards/link-1-light.svg" alt="GitHub: @ManojKale1244" width="23%" />
+</picture>
+</a>
+<a href="https://linkedin.com/in/manoj-kale-66ab8a32b">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" />
+  <img src="profile/cards/link-2-light.svg" alt="LinkedIn: manoj-kale" width="23%" />
+</picture>
+</a>
+<a href="mailto:manojkale187@gmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
+  <img src="profile/cards/link-3-light.svg" alt="Email: manojkale187@gmail.com" width="23%" />
+</picture>
+</a>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
-
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" />
+  <img src="profile/cards/footer-light.svg" alt="git push origin main — Everything up-to-date" width="100%" />
+</picture>
+</p>

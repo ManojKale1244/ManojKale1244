@@ -1,0 +1,93 @@
+{
+  "username": "ManojKale1244",
+  "shortName": "MANOJ",
+  "role": "Software Developer",
+  "location": "India",
+  "photo": "profile/photo.jpg",
+  "about": [
+    {
+      "message": "Building AI-Powered Code Review Assistant & portfolio",
+      "date": "today"
+    },
+    {
+      "message": "Learning System Design & TypeScript architecture",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped AgriScope & Chakravyuh 2.0 full-stack apps",
+      "date": "last month"
+    },
+    {
+      "message": "Started full-stack & MERN development journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "JavaScript",
+    "Java",
+    "C",
+    "HTML5",
+    "CSS3",
+    "MySQL",
+    "AWS",
+    "Git",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "name": "AI-Powered-Code-Review-Assistant",
+      "url": "https://github.com/ManojKale1244/AI-Powered-Code-Review-Assistant",
+      "description": "Automated AI assistant for reviewing pull requests and code quality.",
+      "language": "TypeScript",
+      "tags": ["AI", "Code Review", "TypeScript"]
+    },
+    {
+      "name": "AgriScope",
+      "url": "https://github.com/ManojKale1244/AgriScope",
+      "description": "Smart agriculture platform for crop insights and farm analytics.",
+      "language": "JavaScript",
+      "tags": ["MERN", "Analytics", "Web"]
+    },
+    {
+      "name": "Chakravyuh2.0",
+      "url": "https://github.com/ManojKale1244/Chakravyuh2.0",
+      "description": "Interactive full-stack web application built with modern JS.",
+      "language": "JavaScript",
+      "tags": ["Full Stack", "React", "Node.js"]
+    },
+    {
+      "name": "AssignmentDeadline_server",
+      "url": "https://github.com/ManojKale1244/AssignmentDeadline_server",
+      "description": "Backend API server for tracking student assignment deadlines.",
+      "language": "JavaScript",
+      "tags": ["Express", "REST API", "Node.js"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@ManojKale1244",
+      "url": "https://github.com/ManojKale1244",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "manoj-kale",
+      "url": "https://linkedin.com/in/manoj-kale-66ab8a32b",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "manojkale187@gmail.com",
+      "url": "mailto:manojkale187@gmail.com",
+      "icon": "email"
+    }
+  ]
+}
